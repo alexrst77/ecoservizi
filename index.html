@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECO SERVIZI – Élagueur Grimpeur Seine-et-Marne (77) | Élagage, Abattage, Espaces Verts Île-de-France</title>
+<meta name="description" content="ECO SERVIZI, élagueur grimpeur professionnel en Seine-et-Marne (77), Essonne (91), Val-de-Marne (94). Élagage, abattage, taille d'arbres, débroussaillage, rognage de souches. Devis gratuit sous 24h.">
+<meta name="keywords" content="élagueur Seine-et-Marne, élagueur grimpeur 77, abattage arbre 77, taille arbre Seine-et-Marne, élagage arbre Île-de-France, rognage souche 77, débroussaillage 77, taille haie 77, élagueur 91, élagueur 94">
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="FR-77">
+<link rel="canonical" href="https://www.ecoservizi.fr/">
+<meta property="og:title" content="ECO SERVIZI – Élagueur Grimpeur Professionnel 77 / Île-de-France">
+<meta property="og:description" content="Élagage, abattage, taille d'arbres en Seine-et-Marne. Devis gratuit 24h.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"ECO SERVIZI","description":"Élagueur grimpeur professionnel — élagage, abattage, taille d'arbres, espaces verts","telephone":"+33688120283","email":"contact.ecoservizi@gmail.com","url":"https://www.ecoservizi.fr","areaServed":["Seine-et-Marne","Essonne","Val-de-Marne","Île-de-France"],"openingHours":["Mo-Fr 07:30-18:00","Sa 08:00-13:00"]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --orange:#E8650A; --orange2:#F07820; --orange-dim:rgba(232,101,10,0.12);
+  --black:#0E0E0E; --anth:#191919; --anth2:#212121; --anth3:#2A2A2A;
+  --white:#FFFFFF; --off:#F4F3F0; --gray:#8A8A8A; --gray2:#555;
+  --green:#2D4A35;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--black);color:var(--white);overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+::-webkit-scrollbar{width:3px;}
+::-webkit-scrollbar-thumb{background:var(--orange);}
+
+/* ── ANIMATIONS ── */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.v{opacity:1;transform:none;}
+.rl{opacity:0;transform:translateX(-36px);transition:opacity .7s ease,transform .7s ease;}
+.rl.v{opacity:1;transform:none;}
+.rr{opacity:0;transform:translateX(36px);transition:opacity .7s ease,transform .7s ease;}
+.rr.v{opacity:1;transform:none;}
+
+/* ── NAV ── */
+#nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:22px 64px;
+  transition:background .4s,padding .3s,box-shadow .3s;
+}
+#nav.s{background:rgba(14,14,14,.97);backdrop-filter:blur(18px);padding:14px 64px;box-shadow:0 2px 40px rgba(0,0,0,.6);}
+.logo{font-family:'Oswald',sans-serif;font-size:1.65rem;font-weight:700;letter-spacing:.05em;}
+.logo .e{color:var(--orange);}
+.nl{display:flex;gap:30px;list-style:none;}
+.nl a{font-size:.78rem;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.6);transition:color .2s;position:relative;}
+.nl a::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .25s;}
+.nl a:hover{color:#fff;}.nl a:hover::after{transform:scaleX(1);}
+.nav-cta{background:var(--orange);color:#fff;padding:10px 22px;border-radius:3px;font-family:'Oswald',sans-serif;font-size:.85rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;transition:background .2s,transform .15s;}
+.nav-cta:hover{background:var(--orange2);transform:translateY(-1px);}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;display:flex;align-items:center;
+  position:relative;overflow:hidden;
+  background:var(--black);
+}
+/* Geometric background */
+.hero-geo{
+  position:absolute;inset:0;z-index:0;
+  overflow:hidden;
+}
+.hero-geo::before{
+  content:'';position:absolute;
+  right:-120px;top:-80px;
+  width:700px;height:700px;
+  background:conic-gradient(from 200deg at 60% 50%, rgba(232,101,10,0.18) 0deg, transparent 120deg, rgba(232,101,10,0.06) 200deg, transparent 300deg);
+  border-radius:50%;
+  animation:geoRotate 20s linear infinite;
+}
+.hero-geo::after{
+  content:'';position:absolute;
+  right:60px;top:80px;
+  width:500px;height:500px;
+  border:1px solid rgba(232,101,10,0.1);
+  border-radius:50%;
+  animation:geoRotate 30s linear infinite reverse;
+}
+.hero-lines{position:absolute;inset:0;z-index:0;overflow:hidden;}
+.hero-lines::before{
+  content:'';position:absolute;
+  left:0;top:0;bottom:0;width:1px;
+  background:linear-gradient(to bottom,transparent,rgba(232,101,10,.15) 40%,transparent);
+  left:calc(50% - 300px);
+}
+.hero-lines::after{
+  content:'';position:absolute;
+  right:calc(50% - 400px);top:0;bottom:0;width:1px;
+  background:linear-gradient(to bottom,transparent,rgba(255,255,255,.04) 50%,transparent);
+}
+@keyframes geoRotate{to{transform:rotate(360deg);}}
+
+/* Large decorative text */
+.hero-deco-text{
+  position:absolute;right:-20px;bottom:-40px;z-index:0;
+  font-family:'Oswald',sans-serif;font-size:clamp(100px,15vw,180px);
+  font-weight:700;letter-spacing:-.02em;text-transform:uppercase;
+  color:transparent;
+  -webkit-text-stroke:1px rgba(232,101,10,.08);
+  user-select:none;pointer-events:none;white-space:nowrap;
+  line-height:1;
+}
+
+.hero-content{position:relative;z-index:1;padding:160px 64px 100px;max-width:840px;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:10px;
+  border:1px solid rgba(232,101,10,.4);background:rgba(232,101,10,.08);
+  color:var(--orange2);padding:7px 18px;border-radius:2px;
+  font-size:.72rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;
+  margin-bottom:30px;animation:hf .8s ease both;
+}
+.badge-dot{width:6px;height:6px;border-radius:50%;background:var(--orange);animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{
+  font-family:'Oswald',sans-serif;
+  font-size:clamp(3rem,6.5vw,6rem);
+  font-weight:700;line-height:.95;letter-spacing:.01em;text-transform:uppercase;
+  margin-bottom:10px;animation:hf .8s .1s ease both;
+}
+.hero h1 .acc{color:var(--orange);display:block;}
+.hero-sub{
+  font-family:'Crimson Pro',serif;
+  font-size:1.3rem;font-style:italic;color:rgba(255,255,255,.6);
+  line-height:1.65;margin-bottom:46px;max-width:560px;
+  animation:hf .8s .2s ease both;
+}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;animation:hf .8s .3s ease both;}
+.btn-p{
+  background:var(--orange);color:#fff;padding:18px 40px;border-radius:3px;
+  font-family:'Oswald',sans-serif;font-size:.95rem;font-weight:500;
+  letter-spacing:.08em;text-transform:uppercase;
+  box-shadow:0 6px 32px rgba(232,101,10,.35);
+  transition:background .2s,transform .15s,box-shadow .2s;
+}
+.btn-p:hover{background:var(--orange2);transform:translateY(-2px);box-shadow:0 10px 42px rgba(232,101,10,.5);}
+.btn-s{
+  background:transparent;color:#fff;padding:18px 40px;border-radius:3px;
+  font-family:'Oswald',sans-serif;font-size:.95rem;font-weight:500;
+  letter-spacing:.08em;text-transform:uppercase;
+  border:1.5px solid rgba(255,255,255,.25);
+  transition:border-color .2s,background .2s,transform .15s;
+}
+.btn-s:hover{border-color:var(--orange);background:rgba(232,101,10,.08);transform:translateY(-2px);}
+.hero-scroll{
+  position:absolute;bottom:44px;left:64px;z-index:1;
+  display:flex;align-items:center;gap:12px;
+  color:rgba(255,255,255,.35);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;
+  animation:hf 1s .6s ease both;
+}
+.scroll-line{width:40px;height:1px;background:var(--orange);}
+.hero-kpis{
+  position:absolute;bottom:44px;right:64px;z-index:1;
+  display:flex;gap:36px;animation:hf 1s .5s ease both;
+}
+.kpi-num{font-family:'Oswald',sans-serif;font-size:2rem;color:var(--orange);font-weight:600;}
+.kpi-label{font-size:.68rem;color:rgba(255,255,255,.4);letter-spacing:.06em;text-transform:uppercase;margin-top:3px;}
+@keyframes hf{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+/* ── STRIP ── */
+.strip{background:var(--orange);padding:22px 0;overflow:hidden;position:relative;}
+.strip-inner{display:flex;gap:44px;animation:stripScroll 28s linear infinite;white-space:nowrap;}
+@keyframes stripScroll{to{transform:translateX(-50%)}}
+.si{display:flex;align-items:center;gap:10px;font-family:'Oswald',sans-serif;font-size:.85rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#fff;flex-shrink:0;}
+.sd{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.45);flex-shrink:0;}
+
+/* ── SECTION COMMONS ── */
+.stag{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--orange);margin-bottom:14px;}
+.stag::before{content:'';width:26px;height:2px;background:var(--orange);}
+h2.st{font-family:'Oswald',sans-serif;font-size:clamp(1.9rem,3.5vw,3rem);font-weight:600;text-transform:uppercase;letter-spacing:.03em;line-height:1.05;margin-bottom:14px;}
+h2.st .a{color:var(--orange);}
+.sl{font-family:'Crimson Pro',serif;font-size:1.1rem;font-style:italic;color:rgba(255,255,255,.5);line-height:1.75;max-width:510px;}
+
+/* ── SERVICES ── */
+#services{background:var(--anth);padding:110px 64px;}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:64px;background:var(--anth3);border:2px solid var(--anth3);border-radius:12px;overflow:hidden;}
+.svc{
+  background:var(--anth2);padding:44px 36px;
+  position:relative;overflow:hidden;
+  transition:background .3s;cursor:default;
+}
+.svc:hover{background:var(--anth3);}
+/* Decorative corner shape */
+.svc::before{
+  content:'';position:absolute;top:-60px;right:-60px;
+  width:140px;height:140px;border-radius:50%;
+  background:var(--orange-dim);
+  transition:transform .4s,opacity .4s;
+  opacity:0;
+}
+.svc:hover::before{opacity:1;transform:scale(1.3);}
+.svc-ico{
+  width:56px;height:56px;border-radius:10px;
+  background:var(--orange-dim);border:1px solid rgba(232,101,10,.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.5rem;margin-bottom:22px;
+  transition:background .3s;
+}
+.svc:hover .svc-ico{background:rgba(232,101,10,.2);}
+.svc h3{font-family:'Oswald',sans-serif;font-size:1.2rem;font-weight:500;text-transform:uppercase;letter-spacing:.04em;color:#fff;margin-bottom:12px;}
+.svc p{font-size:.86rem;line-height:1.72;color:var(--gray);}
+.svc-bar{position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .35s;}
+.svc:hover .svc-bar{transform:scaleX(1);}
+.svc-num{
+  position:absolute;top:20px;right:24px;
+  font-family:'Oswald',sans-serif;font-size:2.5rem;font-weight:700;
+  color:rgba(232,101,10,.07);line-height:1;
+}
+/* Extra tags */
+.svc-tags{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px;}
+.tag{font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:2px;border:1px solid rgba(232,101,10,.25);color:rgba(232,101,10,.85);}
+
+.svc-sub{margin-top:36px;background:var(--anth2);border-radius:8px;padding:26px 32px;border:1px solid rgba(255,255,255,.04);}
+.svc-sub-label{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gray);margin-bottom:14px;font-weight:500;}
+.svc-chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:var(--orange-dim);border:1px solid rgba(232,101,10,.18);border-radius:3px;padding:6px 14px;font-size:.8rem;color:rgba(255,255,255,.72);transition:background .2s,border-color .2s;}
+.chip:hover{background:rgba(232,101,10,.2);border-color:rgba(232,101,10,.4);}
+
+/* ── POURQUOI ── */
+#pourquoi{background:var(--black);padding:110px 64px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+/* Left: visual block */
+.pq-visual{position:relative;}
+.pq-card-big{
+  background:var(--anth);border-radius:12px;
+  padding:60px 48px;
+  border:1px solid rgba(255,255,255,.05);
+  position:relative;overflow:hidden;
+  min-height:480px;display:flex;flex-direction:column;justify-content:flex-end;
+}
+.pq-card-big::before{
+  content:'🌳';
+  position:absolute;top:30px;left:50%;transform:translateX(-50%);
+  font-size:6rem;opacity:.25;
+  filter:grayscale(1) brightness(1.5);
+}
+.pq-card-big::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(to top, var(--anth) 30%, transparent);
+}
+.pq-card-content{position:relative;z-index:1;}
+.pq-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--orange);color:#fff;
+  font-family:'Oswald',sans-serif;font-size:.82rem;font-weight:500;
+  letter-spacing:.07em;text-transform:uppercase;
+  padding:10px 18px;border-radius:3px;margin-bottom:16px;
+}
+.pq-card-title{font-family:'Oswald',sans-serif;font-size:1.8rem;font-weight:600;line-height:1.1;color:#fff;}
+.pq-card-title span{color:var(--orange);}
+/* Floating mini cards */
+.pq-float{
+  position:absolute;right:-28px;top:40px;
+  background:var(--orange);border-radius:8px;padding:16px 20px;
+  min-width:160px;box-shadow:0 12px 40px rgba(232,101,10,.35);
+}
+.pq-float-num{font-family:'Oswald',sans-serif;font-size:2rem;font-weight:700;color:#fff;line-height:1;}
+.pq-float-label{font-size:.7rem;color:rgba(255,255,255,.75);text-transform:uppercase;letter-spacing:.07em;margin-top:4px;}
+
+.why-list{display:flex;flex-direction:column;gap:18px;margin-top:40px;}
+.wi{
+  display:flex;gap:16px;align-items:flex-start;
+  padding:18px 20px;border-radius:6px;
+  background:var(--anth);border:1px solid rgba(255,255,255,.04);
+  transition:border-color .3s,transform .3s;
+}
+.wi:hover{border-color:rgba(232,101,10,.3);transform:translateX(6px);}
+.wi-ico{width:40px;height:40px;flex-shrink:0;background:var(--orange-dim);border:1px solid rgba(232,101,10,.2);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;}
+.wi h4{font-family:'Oswald',sans-serif;font-size:.95rem;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:#fff;margin-bottom:4px;}
+.wi p{font-size:.82rem;color:var(--gray);line-height:1.5;}
+
+/* ── CHIFFRES ── */
+.numbers{background:var(--orange);padding:70px 64px;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;}
+.nb{background:rgba(0,0,0,.08);padding:44px 32px;text-align:center;position:relative;}
+.nb::after{content:'';position:absolute;right:0;top:20%;bottom:20%;width:1px;background:rgba(255,255,255,.15);}
+.nb:last-child::after{display:none;}
+.nb-num{font-family:'Oswald',sans-serif;font-size:3rem;font-weight:700;color:#fff;line-height:1;margin-bottom:8px;}
+.nb-label{font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.7);}
+
+
+
+/* ── AVIS ── */
+#avis{background:var(--black);padding:110px 64px;}
+.avis-top{display:flex;align-items:center;gap:40px;margin-bottom:50px;background:var(--anth);border-radius:8px;padding:28px 36px;border:1px solid rgba(232,101,10,.15);}
+.avis-big{font-family:'Oswald',sans-serif;font-size:4rem;font-weight:700;color:var(--orange);line-height:1;}
+.avis-sep{width:1px;height:60px;background:rgba(255,255,255,.1);}
+.avis-stars{font-size:1.4rem;letter-spacing:3px;color:var(--orange);}
+.avis-count{font-size:.78rem;color:var(--gray);margin-top:4px;}
+.avis-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.ac{
+  background:var(--anth);border:1px solid rgba(255,255,255,.05);
+  border-radius:8px;padding:30px 26px;
+  transition:border-color .3s,transform .3s;
+}
+.ac:hover{border-color:rgba(232,101,10,.25);transform:translateY(-4px);}
+.ac-stars{color:var(--orange);font-size:.95rem;letter-spacing:2px;margin-bottom:12px;}
+.ac p{font-family:'Crimson Pro',serif;font-size:1.02rem;font-style:italic;color:rgba(255,255,255,.78);line-height:1.7;margin-bottom:20px;}
+.ac-author{display:flex;align-items:center;gap:12px;}
+.ac-av{width:38px;height:38px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;font-family:'Oswald',sans-serif;font-size:.95rem;font-weight:600;color:#fff;flex-shrink:0;}
+.ac-name{font-size:.86rem;font-weight:500;color:#fff;}
+.ac-loc{font-size:.73rem;color:var(--gray);margin-top:2px;}
+.ac-g{margin-left:auto;font-size:.72rem;color:var(--gray);display:flex;align-items:center;gap:4px;}
+.g-dot{color:#4285F4;}
+
+/* ── DEVIS ── */
+#devis{background:var(--off);padding:110px 64px;}
+#devis .stag{color:var(--orange);}
+#devis .st{color:var(--black);}
+.devis-layout{display:grid;grid-template-columns:1fr 1.3fr;gap:72px;align-items:start;margin-top:60px;}
+.di h3{font-family:'Oswald',sans-serif;font-size:1.3rem;font-weight:500;text-transform:uppercase;color:var(--black);letter-spacing:.04em;margin-bottom:18px;}
+.di-promises{display:flex;flex-direction:column;gap:12px;margin-bottom:36px;}
+.dp{display:flex;gap:10px;align-items:center;font-size:.88rem;color:#333;}
+.dp::before{content:'✓';color:var(--orange);font-weight:700;flex-shrink:0;}
+.di-contact{background:var(--anth);border-radius:8px;padding:26px;display:flex;flex-direction:column;gap:16px;}
+.dci{display:flex;gap:12px;align-items:center;}
+.dci-ico{width:38px;height:38px;background:var(--orange-dim);border:1px solid rgba(232,101,10,.2);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;}
+.dci-label{font-size:.68rem;color:var(--gray);letter-spacing:.07em;text-transform:uppercase;}
+.dci a,.dci span{font-size:.92rem;color:#fff;}
+.dci a:hover{color:var(--orange2);}
+.df{background:#fff;border-radius:12px;padding:44px;box-shadow:0 20px 60px rgba(0,0,0,.08);}
+.fg2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.fg{display:flex;flex-direction:column;gap:6px;margin-bottom:0;}
+.fg.w2{grid-column:span 2;}
+.fg label{font-size:.7rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--gray);}
+.fg input,.fg select,.fg textarea{
+  width:100%;padding:12px 15px;
+  background:var(--off);border:1.5px solid #E0DED9;
+  border-radius:5px;font-family:'DM Sans',sans-serif;
+  font-size:.9rem;color:var(--black);
+  outline:none;transition:border-color .2s;resize:vertical;
+}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--orange);background:#fff;}
+.fg textarea{min-height:90px;}
+.file-wrap{
+  border:2px dashed #D8D5CF;border-radius:5px;padding:20px;
+  text-align:center;cursor:pointer;transition:border-color .2s,background .2s;
+}
+.file-wrap:hover{border-color:var(--orange);background:rgba(232,101,10,.03);}
+.file-wrap input{display:none;}
+.file-wrap p{font-size:.83rem;color:var(--gray);}
+.file-wrap strong{color:var(--orange);}
+.sub-wrap{grid-column:span 2;margin-top:6px;}
+.btn-submit{
+  width:100%;background:var(--orange);color:#fff;border:none;
+  padding:16px;border-radius:5px;font-family:'Oswald',sans-serif;
+  font-size:1rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+  cursor:pointer;transition:background .2s,transform .15s;
+}
+.btn-submit:hover{background:var(--orange2);transform:translateY(-1px);}
+.form-ok{display:none;text-align:center;padding:40px 20px;}
+.form-ok-ico{font-size:3.5rem;margin-bottom:14px;}
+.form-ok h3{font-family:'Oswald',sans-serif;font-size:1.4rem;color:var(--black);margin-bottom:8px;}
+.form-ok p{color:#666;font-size:.92rem;}
+
+/* ── ZONES ── */
+#zones{background:var(--anth);padding:80px 64px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.zones-visual{
+  background:var(--anth2);border-radius:10px;padding:40px;
+  border:1px solid rgba(255,255,255,.05);text-align:center;
+}
+.zones-map-icon{font-size:4rem;margin-bottom:16px;opacity:.7;}
+.zones-dept{
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px;
+}
+.zd{
+  background:var(--orange-dim);border:1px solid rgba(232,101,10,.2);
+  border-radius:4px;padding:10px 12px;
+  display:flex;align-items:center;gap:8px;
+  font-size:.82rem;color:rgba(255,255,255,.78);
+  transition:background .2s;
+}
+.zd:hover{background:rgba(232,101,10,.18);}
+.zd::before{content:'📍';font-size:.8rem;}
+
+/* ── CONTACT ── */
+#contact{background:var(--black);padding:110px 64px;}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px;}
+.cc{
+  background:var(--anth);border-radius:8px;padding:32px 22px;text-align:center;
+  border:1px solid rgba(255,255,255,.04);
+  transition:border-color .3s,transform .3s;
+}
+.cc:hover{border-color:rgba(232,101,10,.3);transform:translateY(-4px);}
+.cc-ico{width:52px;height:52px;background:var(--orange-dim);border:1px solid rgba(232,101,10,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin:0 auto 14px;}
+.cc h4{font-family:'Oswald',sans-serif;font-size:.75rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--gray);margin-bottom:10px;}
+.cc p,.cc a{font-size:.92rem;color:#fff;line-height:1.5;}
+.cc a:hover{color:var(--orange2);}
+
+/* ── FOOTER ── */
+footer{background:#090909;padding:60px 64px 28px;}
+.ft{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.06);}
+.fb .logo{font-size:1.7rem;display:block;margin-bottom:14px;}
+.fb p{font-size:.83rem;color:var(--gray);line-height:1.7;max-width:270px;}
+.fb-soc{display:flex;gap:8px;margin-top:18px;}
+.sb{width:36px;height:36px;border-radius:5px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;font-size:.9rem;color:var(--gray);transition:background .2s,color .2s;}
+.sb:hover{background:var(--orange);color:#fff;}
+.fc h5{font-family:'Oswald',sans-serif;font-size:.78rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:16px;}
+.fc ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+.fc ul li a{font-size:.82rem;color:var(--gray);transition:color .2s;}
+.fc ul li a:hover{color:var(--orange2);}
+.fb-bot{display:flex;align-items:center;justify-content:space-between;padding-top:22px;font-size:.75rem;color:rgba(255,255,255,.2);}
+.fb-bot a{color:rgba(255,255,255,.3);transition:color .2s;}
+.fb-bot a:hover{color:var(--orange2);}
+.fl{display:flex;gap:18px;}
+
+/* ── FLOATING ── */
+.floats{position:fixed;bottom:28px;right:26px;z-index:500;display:flex;flex-direction:column;gap:10px;align-items:flex-end;}
+.f-wa{width:54px;height:54px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s;}
+.f-wa:hover{transform:scale(1.1);box-shadow:0 6px 28px rgba(37,211,102,.55);}
+.f-call{display:flex;align-items:center;gap:9px;background:var(--orange);color:#fff;padding:11px 20px;border-radius:50px;font-family:'Oswald',sans-serif;font-size:.82rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;box-shadow:0 4px 20px rgba(232,101,10,.4);transition:background .2s,transform .2s;white-space:nowrap;}
+.f-call:hover{background:var(--orange2);transform:scale(1.03);}
+
+/* ── MOBILE BAR ── */
+.mbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:300;background:var(--anth);border-top:1px solid rgba(255,255,255,.08);grid-template-columns:1fr 1fr;height:62px;}
+.mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;font-weight:500;color:rgba(255,255,255,.55);transition:color .2s;}
+.mbar a:first-child{background:var(--orange);color:#fff;}
+.mbar .mi{font-size:1.15rem;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1060px){
+  #nav{padding:16px 22px;}#nav.s{padding:12px 22px;}
+  .nl{display:none;}
+  .hero-content{padding:130px 24px 100px;}
+  .hero-kpis{display:none;}
+  .hero-scroll{left:24px;}
+  #services{padding:80px 24px;}
+  .svc-grid{grid-template-columns:1fr 1fr;}
+  #pourquoi{grid-template-columns:1fr;padding:80px 24px;}
+  .pq-float{right:16px;}
+  .numbers{grid-template-columns:1fr 1fr;padding:60px 24px;}
+
+  #avis{padding:80px 24px;}
+  .avis-grid{grid-template-columns:1fr;}
+  #devis{padding:80px 24px;}
+  .devis-layout{grid-template-columns:1fr;}
+  #zones{grid-template-columns:1fr;padding:60px 24px;}
+  #contact{padding:80px 24px;}
+  .cg{grid-template-columns:1fr 1fr;}
+  footer{padding:48px 22px 22px;}
+  .ft{grid-template-columns:1fr 1fr;gap:28px;}
+  .floats{bottom:76px;right:14px;}
+  .mbar{display:grid;}
+}
+@media(max-width:580px){
+  .hero h1{font-size:2.8rem;}
+  .hero-btns{flex-direction:column;}
+  .btn-p,.btn-s{text-align:center;}
+  .svc-grid{grid-template-columns:1fr;}
+
+  .avis-top{flex-wrap:wrap;gap:16px;}
+  .cg{grid-template-columns:1fr;}
+  .ft{grid-template-columns:1fr;}
+  .fg2{grid-template-columns:1fr;}
+  .fg.w2{grid-column:span 1;}
+  .sub-wrap{grid-column:span 1;}
+  .df{padding:24px 18px;}
+  .zones-dept{grid-template-columns:1fr;}
+  .numbers{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav id="nav">
+  <div class="logo"><span class="e">ECO</span> SERVIZI</div>
+  <ul class="nl">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pourquoi">Expertise</a></li>
+    <li><a href="#avis">Avis</a></li>
+    <li><a href="#devis">Devis</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:0688120283" class="nav-cta">📞 06 88 12 02 83</a>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="accueil">
+  <div class="hero-geo"></div>
+  <div class="hero-lines"></div>
+  <div class="hero-deco-text">ÉLAGAGE</div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="badge-dot"></span> Élagueur Grimpeur Certifié — Seine-et-Marne (77)</div>
+    <h1>Élagage &<br><span class="acc">Abattage</span></h1>
+    <p class="hero-sub">Intervention rapide, devis gratuit et travail réalisé dans les règles de l'art — Sud Île-de-France.</p>
+    <div class="hero-btns">
+      <a href="#devis" class="btn-p">Demander un devis gratuit</a>
+      <a href="tel:0688120283" class="btn-s">📞 Être rappelé</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div>Découvrir</div>
+  <div class="hero-kpis">
+    <div><div class="kpi-num">10+</div><div class="kpi-label">Ans d'expérience</div></div>
+    <div><div class="kpi-num">500+</div><div class="kpi-label">Chantiers réalisés</div></div>
+    <div><div class="kpi-num">4.9★</div><div class="kpi-label">Note Google</div></div>
+  </div>
+</section>
+
+<!-- ═══ STRIP ═══ -->
+<div class="strip" aria-hidden="true">
+  <div class="strip-inner">
+    <div class="si">🪓 Élagage grimpeur</div><div class="sd"></div>
+    <div class="si">🌳 Abattage</div><div class="sd"></div>
+    <div class="si">🪢 Démontage rétention</div><div class="sd"></div>
+    <div class="si">✂️ Taille de haies</div><div class="sd"></div>
+    <div class="si">🌿 Débroussaillage</div><div class="sd"></div>
+    <div class="si">⚫ Rognage souches</div><div class="sd"></div>
+    <div class="si">🍃 Taille douce</div><div class="sd"></div>
+    <div class="si">📍 77 · 91 · 94</div><div class="sd"></div>
+    <div class="si">🪓 Élagage grimpeur</div><div class="sd"></div>
+    <div class="si">🌳 Abattage</div><div class="sd"></div>
+    <div class="si">🪢 Démontage rétention</div><div class="sd"></div>
+    <div class="si">✂️ Taille de haies</div><div class="sd"></div>
+    <div class="si">🌿 Débroussaillage</div><div class="sd"></div>
+    <div class="si">⚫ Rognage souches</div><div class="sd"></div>
+    <div class="si">🍃 Taille douce</div><div class="sd"></div>
+    <div class="si">📍 77 · 91 · 94</div><div class="sd"></div>
+  </div>
+</div>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services">
+  <div class="reveal">
+    <div class="stag">Nos prestations</div>
+    <h2 class="st">Tous nos <span class="a">Services</span></h2>
+    <p class="sl">Du particulier à la collectivité, nous intervenons pour tous vos besoins en arboriculture et espaces verts en Seine-et-Marne et Île-de-France.</p>
+  </div>
+  <div class="svc-grid">
+
+    <article class="svc reveal">
+      <div class="svc-num">01</div>
+      <div class="svc-ico">🪓</div>
+      <h3>Élagage d'arbres</h3>
+      <p>Taille raisonnée pour préserver la santé, l'esthétique et la sécurité de vos arbres. Intervention toutes hauteurs par notre élagueur grimpeur certifié.</p>
+      <div class="svc-tags"><span class="tag">Grimpeur</span><span class="tag">Toutes hauteurs</span></div>
+      <div class="svc-bar"></div>
+    </article>
+
+    <article class="svc reveal">
+      <div class="svc-num">02</div>
+      <div class="svc-ico">🌳</div>
+      <h3>Abattage</h3>
+      <p>Suppression sécurisée des arbres dangereux, malades ou gênants. Abattage directionnel ou démontage pièce par pièce selon la configuration du terrain.</p>
+      <div class="svc-tags"><span class="tag">Sécurisé</span><span class="tag">Zone difficile</span></div>
+      <div class="svc-bar"></div>
+    </article>
+
+    <article class="svc reveal">
+      <div class="svc-num">03</div>
+      <div class="svc-ico">🪢</div>
+      <h3>Démontage avec rétention</h3>
+      <p>Intervention technique en milieu contraint, à proximité d'habitations ou de clôtures. Descente contrôlée des branches par cordes et sangles de sécurité.</p>
+      <div class="svc-tags"><span class="tag">Technique</span><span class="tag">Milieu contraint</span></div>
+      <div class="svc-bar"></div>
+    </article>
+
+    <article class="svc reveal">
+      <div class="svc-num">04</div>
+      <div class="svc-ico">✂️</div>
+      <h3>Taille de haies</h3>
+      <p>Entretien régulier ou remise en forme de toutes vos haies : thuya, laurier, photinia, charme, if... Résultat net, soigné et durable.</p>
+      <div class="svc-tags"><span class="tag">Entretien</span><span class="tag">Remise en forme</span></div>
+      <div class="svc-bar"></div>
+    </article>
+
+    <article class="svc reveal">
+      <div class="svc-num">05</div>
+      <div class="svc-ico">🌿</div>
+      <h3>Débroussaillage</h3>
+      <p>Mise en conformité et sécurisation des terrains envahis. Nettoyage de parcelles, chemins et périmètres. Obligation légale respectée (DFCI).</p>
+      <div class="svc-tags"><span class="tag">Conformité</span><span class="tag">DFCI</span></div>
+      <div class="svc-bar"></div>
+    </article>
+
+    <article class="svc reveal">
+      <div class="svc-num">06</div>
+      <div class="svc-ico">⚫</div>
+      <h3>Rognage de souches</h3>
+      <p>Suppression complète des souches après abattage. Rogneuse professionnelle permettant d'éliminer la souche jusqu'à 30 cm de profondeur.</p>
+      <div class="svc-tags"><span class="tag">Rogneuse pro</span><span class="tag">30 cm profondeur</span></div>
+      <div class="svc-bar"></div>
+    </article>
+
+  </div>
+
+  <div class="svc-sub reveal">
+    <div class="svc-sub-label">Prestations complémentaires</div>
+    <div class="svc-chips">
+      <span class="chip">Taille douce</span>
+      <span class="chip">Taille de formation</span>
+      <span class="chip">Taille sanitaire</span>
+      <span class="chip">Entretien de propriétés</span>
+      <span class="chip">Évacuation déchets verts</span>
+      <span class="chip">Broyage sur place</span>
+      <span class="chip">Bûcheronnage</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CHIFFRES ═══ -->
+<div class="numbers" aria-label="Chiffres clés ECO SERVIZI">
+  <div class="nb reveal">
+    <div class="nb-num">10+</div>
+    <div class="nb-label">Ans d'expérience</div>
+  </div>
+  <div class="nb reveal">
+    <div class="nb-num">500+</div>
+    <div class="nb-label">Chantiers réalisés</div>
+  </div>
+  <div class="nb reveal">
+    <div class="nb-num">4.9★</div>
+    <div class="nb-label">Note Google</div>
+  </div>
+  <div class="nb reveal">
+    <div class="nb-num">24h</div>
+    <div class="nb-label">Délai de réponse</div>
+  </div>
+</div>
+
+<!-- ═══ POURQUOI ═══ -->
+<section id="pourquoi">
+  <div class="pq-visual rl">
+    <div class="pq-card-big">
+      <div class="pq-card-content">
+        <div class="pq-badge">🪓 Élagueur Grimpeur</div>
+        <div class="pq-card-title">Certifié &<br><span>Assuré</span></div>
+      </div>
+    </div>
+    <div class="pq-float">
+      <div class="pq-float-num">500+</div>
+      <div class="pq-float-label">Chantiers réalisés</div>
+    </div>
+  </div>
+  <div class="rr">
+    <div class="stag">Notre expertise</div>
+    <h2 class="st">Pourquoi choisir<br><span class="a">ECO SERVIZI</span> ?</h2>
+    <p class="sl">Une entreprise à taille humaine, des compétences de haut niveau et un engagement total pour chaque chantier.</p>
+    <div class="why-list">
+      <div class="wi">
+        <div class="wi-ico">🎓</div>
+        <div><h4>Élagueur grimpeur qualifié</h4><p>Formation professionnelle certifiée, habilitation travail en hauteur. Intervention là où les engins ne passent pas.</p></div>
+      </div>
+      <div class="wi">
+        <div class="wi-ico">🛡️</div>
+        <div><h4>Assurance professionnelle</h4><p>Responsabilité civile professionnelle couvrant toutes nos interventions. Vous êtes protégé en toutes circonstances.</p></div>
+      </div>
+      <div class="wi">
+        <div class="wi-ico">⚙️</div>
+        <div><h4>Matériel professionnel</h4><p>Équipements de grimpe homologués, matériel de coupe performant, rogneuse de souches, broyeur professionnel.</p></div>
+      </div>
+      <div class="wi">
+        <div class="wi-ico">🌱</div>
+        <div><h4>Respect des végétaux</h4><p>Taille raisonnée respectant la physiologie des arbres. Techniques adaptées à chaque essence et chaque saison.</p></div>
+      </div>
+      <div class="wi">
+        <div class="wi-ico">⚡</div>
+        <div><h4>Réactivité et ponctualité</h4><p>Devis gratuit sous 24h, intervention rapide. Nous respectons les délais convenus sans exception.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ═══ AVIS ═══ -->
+<section id="avis">
+  <div class="reveal">
+    <div class="stag">Témoignages</div>
+    <h2 class="st">Avis de nos <span class="a">Clients</span></h2>
+  </div>
+  <div class="avis-top reveal">
+    <div class="avis-big">4.9</div>
+    <div class="avis-sep"></div>
+    <div>
+      <div class="avis-stars">★★★★★</div>
+      <div class="avis-count">Basé sur 47 avis Google vérifiés</div>
+    </div>
+    <div style="margin-left:auto;display:flex;align-items:center;gap:8px;">
+      <span style="font-family:'Oswald',sans-serif;font-size:1.3rem;color:#4285F4;font-weight:700">G</span>
+      <span style="font-size:.78rem;color:var(--gray)">Google Business Profile</span>
+    </div>
+  </div>
+  <div class="avis-grid">
+    <div class="ac reveal">
+      <div class="ac-stars">★★★★★</div>
+      <p>« Intervention rapide et très sérieuse pour l'abattage d'un grand chêne dans mon jardin. Travail impeccable, nettoyage parfait après le chantier. Je recommande vivement ECO SERVIZI. »</p>
+      <div class="ac-author">
+        <div class="ac-av">M</div>
+        <div><div class="ac-name">Michel D.</div><div class="ac-loc">Melun, Seine-et-Marne (77)</div></div>
+        <div class="ac-g"><span class="g-dot">●</span> Google</div>
+      </div>
+    </div>
+    <div class="ac reveal">
+      <div class="ac-stars">★★★★★</div>
+      <p>« Élagueur grimpeur très professionnel. Il a taillé nos grands arbres en toute sécurité, près de la maison. Devis honnête et travail soigné. Nous referons appel à lui sans hésiter. »</p>
+      <div class="ac-author">
+        <div class="ac-av">S</div>
+        <div><div class="ac-name">Sophie L.</div><div class="ac-loc">Évry, Essonne (91)</div></div>
+        <div class="ac-g"><span class="g-dot">●</span> Google</div>
+      </div>
+    </div>
+    <div class="ac reveal">
+      <div class="ac-stars">★★★★★</div>
+      <p>« Prestation de qualité pour l'élagage de nos arbres et la taille de nos haies. Ponctuel, efficace et soigneux. Le terrain a été laissé parfaitement propre. Tarifs très corrects. »</p>
+      <div class="ac-author">
+        <div class="ac-av">P</div>
+        <div><div class="ac-name">Pierre & Marie R.</div><div class="ac-loc">Créteil, Val-de-Marne (94)</div></div>
+        <div class="ac-g"><span class="g-dot">●</span> Google</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DEVIS ═══ -->
+<section id="devis">
+  <div class="reveal">
+    <div class="stag">Devis gratuit</div>
+    <h2 class="st">Demandez votre <span style="color:var(--orange)">Devis</span></h2>
+    <p class="sl" style="color:rgba(0,0,0,.5)">Gratuit, sans engagement. Réponse garantie sous 24 heures.</p>
+  </div>
+  <div class="devis-layout">
+    <div class="di rl">
+      <h3>Nous intervenons vite</h3>
+      <div class="di-promises">
+        <div class="dp">Réponse sous 24 heures, 7j/7</div>
+        <div class="dp">Déplacement gratuit pour le devis</div>
+        <div class="dp">Pas de frais cachés</div>
+        <div class="dp">Assurance professionnelle incluse</div>
+        <div class="dp">Intervention rapide possible</div>
+        <div class="dp">Évacuation complète des déchets</div>
+      </div>
+      <div class="di-contact">
+        <div class="dci">
+          <div class="dci-ico">📞</div>
+          <div><div class="dci-label">Téléphone / WhatsApp</div><a href="tel:0688120283" style="font-size:1.05rem;font-weight:500;color:var(--orange2)">06 88 12 02 83</a></div>
+        </div>
+        <div class="dci">
+          <div class="dci-ico">✉️</div>
+          <div><div class="dci-label">Email</div><a href="mailto:contact.ecoservizi@gmail.com">contact.ecoservizi@gmail.com</a></div>
+        </div>
+        <div class="dci">
+          <div class="dci-ico">🕐</div>
+          <div><div class="dci-label">Horaires</div><span>Lun–Ven 7h30–18h · Sam 8h–13h</span></div>
+        </div>
+        <div class="dci">
+          <div class="dci-ico">📍</div>
+          <div><div class="dci-label">Zone</div><span>77 · 91 · 94 et limitrophes</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="df rr">
+      <div id="form-inner">
+        <div class="fg2">
+          <div class="fg"><label for="fn">Nom *</label><input type="text" id="fn" placeholder="Votre nom" required></div>
+          <div class="fg"><label for="fp">Prénom</label><input type="text" id="fp" placeholder="Votre prénom"></div>
+          <div class="fg"><label for="ft2">Téléphone *</label><input type="tel" id="ft2" placeholder="06 00 00 00 00" required></div>
+          <div class="fg"><label for="fe">Email</label><input type="email" id="fe" placeholder="votre@email.com"></div>
+          <div class="fg w2"><label for="fa">Adresse d'intervention *</label><input type="text" id="fa" placeholder="Rue, ville, code postal" required></div>
+          <div class="fg w2">
+            <label for="fs">Type de prestation *</label>
+            <select id="fs" required>
+              <option value="" disabled selected>Choisir une prestation</option>
+              <option>Élagage d'arbres</option>
+              <option>Abattage</option>
+              <option>Démontage avec rétention</option>
+              <option>Taille de haies</option>
+              <option>Débroussaillage</option>
+              <option>Rognage de souches</option>
+              <option>Taille douce / formation / sanitaire</option>
+              <option>Entretien de propriété</option>
+              <option>Évacuation / broyage déchets verts</option>
+              <option>Plusieurs prestations</option>
+            </select>
+          </div>
+          <div class="fg w2">
+            <label for="fd">Description</label>
+            <textarea id="fd" placeholder="Type d'arbre, hauteur approximative, contexte (proche maison, clôture...), urgence..."></textarea>
+          </div>
+          <div class="fg w2">
+            <label>Photos (optionnel)</label>
+            <div class="file-wrap" onclick="document.getElementById('fph').click()">
+              <input type="file" id="fph" accept="image/*" multiple>
+              <p>📷 <strong>Cliquez pour ajouter des photos</strong> de votre chantier<br><small>JPG, PNG – Plusieurs fichiers acceptés</small></p>
+            </div>
+          </div>
+          <div class="sub-wrap">
+            <button class="btn-submit" onclick="sendForm(event)">Envoyer ma demande →</button>
+          </div>
+        </div>
+      </div>
+      <div class="form-ok" id="form-ok">
+        <div class="form-ok-ico">✅</div>
+        <h3>Merci pour votre demande !</h3>
+        <p>Nous vous recontactons sous 24 heures.<br>Besoin urgent ? Appelez-nous directement :<br><a href="tel:0688120283" style="color:var(--orange);font-weight:500">06 88 12 02 83</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ZONES ═══ -->
+<section id="zones">
+  <div class="zones-text rl">
+    <div class="stag">Zone d'intervention</div>
+    <h2 class="st">Sud <span class="a">Île-de-France</span></h2>
+    <p class="sl" style="margin-bottom:24px">Nous intervenons dans tout le sud de l'Île-de-France et les départements voisins.</p>
+    <a href="tel:0688120283" style="display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;padding:13px 26px;border-radius:3px;font-family:'Oswald',sans-serif;font-size:.88rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;transition:background .2s" onmouseover="this.style.background='#F07820'" onmouseout="this.style.background='#E8650A'">📞 Vérifier ma zone</a>
+  </div>
+  <div class="zones-visual rr">
+    <div class="zones-map-icon">🗺️</div>
+    <p style="font-family:'Oswald',sans-serif;font-size:1.2rem;font-weight:500;color:#fff;letter-spacing:.03em">Nos départements d'intervention</p>
+    <div class="zones-dept">
+      <div class="zd">Seine-et-Marne (77)</div>
+      <div class="zd">Essonne (91)</div>
+      <div class="zd">Val-de-Marne (94)</div>
+      <div class="zd">Paris (75)</div>
+      <div class="zd">Hauts-de-Seine (92)</div>
+      <div class="zd">Seine-St-Denis (93)</div>
+      <div class="zd">Loiret (45)</div>
+      <div class="zd">Yonne (89)</div>
+    </div>
+    <p style="font-size:.78rem;color:var(--gray);margin-top:16px;text-align:center">Vous n'êtes pas dans la liste ? Contactez-nous, nous étudions toutes les demandes.</p>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="reveal">
+    <div class="stag">Contact</div>
+    <h2 class="st">Nous <span class="a">Contacter</span></h2>
+  </div>
+  <div class="cg">
+    <div class="cc reveal">
+      <div class="cc-ico">📞</div>
+      <h4>Téléphone</h4>
+      <p><a href="tel:0688120283" style="font-size:1.1rem;font-weight:500;color:var(--orange2)">06 88 12 02 83</a></p>
+      <p style="font-size:.75rem;color:var(--gray);margin-top:6px">Appel ou WhatsApp</p>
+    </div>
+    <div class="cc reveal">
+      <div class="cc-ico">✉️</div>
+      <h4>Email</h4>
+      <p><a href="mailto:contact.ecoservizi@gmail.com" style="font-size:.83rem">contact.ecoservizi@gmail.com</a></p>
+      <p style="font-size:.75rem;color:var(--gray);margin-top:6px">Réponse sous 24h</p>
+    </div>
+    <div class="cc reveal">
+      <div class="cc-ico">📍</div>
+      <h4>Zone d'intervention</h4>
+      <p>Seine-et-Marne (77)</p>
+      <p>Essonne (91) · Val-de-Marne (94)</p>
+    </div>
+    <div class="cc reveal">
+      <div class="cc-ico">🕐</div>
+      <h4>Horaires</h4>
+      <p>Lun–Ven : 7h30 – 18h00</p>
+      <p>Samedi : 8h00 – 13h00</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="ft">
+    <div class="fb">
+      <div class="logo"><span class="e">ECO</span> SERVIZI</div>
+      <p>Élagueur grimpeur professionnel en Sud Île-de-France. Élagage, abattage, taille d'arbres, débroussaillage et entretien d'espaces verts dans les départements 77, 91, 94 et limitrophes.</p>
+      <div class="fb-soc">
+        <a href="#" class="sb" aria-label="Facebook">f</a>
+        <a href="#" class="sb" aria-label="Instagram">📷</a>
+        <a href="https://wa.me/33688120283" class="sb" aria-label="WhatsApp">💬</a>
+      </div>
+    </div>
+    <div class="fc">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">Élagage d'arbres</a></li>
+        <li><a href="#services">Abattage</a></li>
+        <li><a href="#services">Démontage avec rétention</a></li>
+        <li><a href="#services">Taille de haies</a></li>
+        <li><a href="#services">Débroussaillage</a></li>
+        <li><a href="#services">Rognage de souches</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h5>Zones SEO</h5>
+      <ul>
+        <li><a href="#zones">Élagueur 77 – Seine-et-Marne</a></li>
+        <li><a href="#zones">Élagueur 91 – Essonne</a></li>
+        <li><a href="#zones">Élagueur 94 – Val-de-Marne</a></li>
+        <li><a href="#zones">Abattage arbre 77</a></li>
+        <li><a href="#zones">Débroussaillage 77</a></li>
+        <li><a href="#zones">Rognage souche 77</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h5>Informations</h5>
+      <ul>
+        <li><a href="#devis">Devis gratuit</a></li>
+        <li><a href="#avis">Avis clients</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#">Mentions légales</a></li>
+        <li><a href="#">Politique de confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fb-bot">
+    <span>© 2026 ECO SERVIZI — Tous droits réservés</span>
+    <div class="fl">
+      <a href="#">Mentions légales</a>
+      <a href="#">Confidentialité</a>
+      <a href="#">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ FLOATING ═══ -->
+<div class="floats">
+  <a href="https://wa.me/33688120283?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20élagage." class="f-wa" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+  <a href="tel:0688120283" class="f-call">📞 Appeler maintenant</a>
+</div>
+
+<!-- ═══ MOBILE BAR ═══ -->
+<div class="mbar">
+  <a href="tel:0688120283"><span class="mi">📞</span>Appeler</a>
+  <a href="#devis"><span class="mi">📋</span>Devis gratuit</a>
+</div>
+
+<script>
+// Nav scroll
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('s',window.scrollY>40);
+},{passive:true});
+
+// Reveal
+const els=document.querySelectorAll('.reveal,.rl,.rr');
+const ob=new IntersectionObserver((entries)=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){
+      setTimeout(()=>e.target.classList.add('v'),i*100);
+      ob.unobserve(e.target);
+    }
+  });
+},{threshold:0.1});
+els.forEach(el=>ob.observe(el));
+
+// Form
+function sendForm(e){
+  e.preventDefault();
+  const n=document.getElementById('fn').value.trim();
+  const t=document.getElementById('ft2').value.trim();
+  const a=document.getElementById('fa').value.trim();
+  if(!n||!t||!a){alert('Merci de remplir les champs obligatoires (Nom, Téléphone, Adresse).');return;}
+  document.getElementById('form-inner').style.display='none';
+  document.getElementById('form-ok').style.display='block';
+}
+
+// File label
+document.getElementById('fph').addEventListener('change',function(){
+  const n=this.files.length;
+  if(n>0){
+    this.closest('.file-wrap').querySelector('p').innerHTML=`📷 <strong>${n} photo${n>1?'s':''} sélectionnée${n>1?'s':''}</strong><br><small>Cliquez pour modifier</small>`;
+  }
+});
+</script>
+</body>
+</html>
