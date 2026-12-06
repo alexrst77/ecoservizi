@@ -1,0 +1,101 @@
+/* ============================================================
+   ECO SERVIZI - surcouche (calculateur elagage + tresorerie solo)
+   ============================================================ */
+:root{ --eco-orange:#E8650A; --eco-orange-2:#F2842C; --eco-anth:#191919; --eco-vert:#2F6B45; }
+
+/* --- Calculateur (meme logique, nouvel habillage) --- */
+#app #contenu{background:#F4F3F0 !important}
+#app #navbar{background:#FFFFFF !important;border-bottom:1px solid rgba(0,0,0,.06) !important}
+#app #onglets{background:#FFFFFF !important}
+#app .onglet.actif{color:var(--eco-orange) !important;border-bottom-color:var(--eco-orange) !important}
+#app .titre-section{color:#191919 !important;font-size:12px !important;font-weight:800 !important;letter-spacing:.08em !important;display:flex;align-items:center;gap:8px;margin:20px 2px 10px !important}
+#app .titre-section::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--eco-orange);flex-shrink:0}
+#app .grille2{gap:8px !important}
+#app .btn-prest{background:#FFFFFF !important;border:1.5px solid rgba(0,0,0,.07) !important;border-radius:14px !important;min-height:50px !important;font-size:14px !important;font-weight:600 !important;color:#191919 !important;box-shadow:0 1px 2px rgba(0,0,0,.04),0 4px 14px rgba(0,0,0,.04) !important;transition:transform .1s,background .15s}
+#app .btn-prest:active{transform:scale(.97)}
+#app .btn-prest.actif{background:linear-gradient(135deg,#F2842C,#E8650A) !important;border-color:#E8650A !important;color:#FFFFFF !important;box-shadow:0 6px 18px rgba(232,101,10,.35) !important}
+#app .grille4{gap:8px !important}
+#app .btn-interv{background:#FFFFFF !important;border:1.5px solid rgba(0,0,0,.07) !important;border-radius:14px !important;height:52px !important;font-size:18px !important;font-weight:700 !important;color:#191919 !important;box-shadow:0 1px 2px rgba(0,0,0,.04) !important}
+#app .btn-interv.actif{background:#191919 !important;border-color:#191919 !important;color:#FFFFFF !important;box-shadow:0 6px 16px rgba(0,0,0,.25) !important}
+#app .champ-tap{background:#FFFFFF !important;border:1.5px solid rgba(0,0,0,.07) !important;border-radius:16px !important;padding:14px 16px !important;box-shadow:0 1px 2px rgba(0,0,0,.04),0 4px 14px rgba(0,0,0,.04) !important}
+#app .champ-tap.actif{border-color:#E8650A !important;box-shadow:0 0 0 4px rgba(232,101,10,.15) !important}
+#app .champ-lbl{color:#8A8A8A !important;font-weight:700 !important}
+#app .champ-val{font-size:34px !important;font-weight:800 !important;color:#191919 !important;letter-spacing:-.5px}
+#app .champ-val.vide{color:#C7C7CC !important}
+#app .champ-res{background:rgba(232,101,10,.1);color:#E8650A !important;font-weight:800 !important;padding:3px 10px;border-radius:10px;margin-left:auto}
+#app .curseur{background:#E8650A !important}
+#app .carte{background:#FFFFFF !important;border:1.5px solid rgba(0,0,0,.07) !important;border-radius:16px !important;box-shadow:0 1px 2px rgba(0,0,0,.04) !important}
+#app .input-texte{border-radius:12px !important}
+#app .input-texte:focus{border-color:#E8650A !important;box-shadow:0 0 0 4px rgba(232,101,10,.12) !important}
+#app .btn-ajout-photo{border:2px dashed rgba(232,101,10,.45) !important;background:rgba(232,101,10,.05) !important;color:#E8650A !important;border-radius:14px !important}
+#app .grille-photos{min-height:0 !important}
+#app .bloc-desig{background:#FFFFFF !important;border:none !important;border-radius:18px !important;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.05),0 8px 24px rgba(0,0,0,.06) !important;margin-top:16px !important}
+#app .bloc-desig-tete{background:#191919 !important;padding:12px 16px !important;border:none !important}
+#app .bloc-desig-titre{color:#FFFFFF !important;font-weight:800 !important;letter-spacing:.06em}
+#app .bloc-desig-tete button{color:#F2842C !important}
+#app .bloc-desig-corps{background:#FBFAF8 !important}
+#app .sous-total{background:rgba(232,101,10,.08) !important;border-radius:12px !important}
+#app .btn-tirete{border:2px dashed rgba(25,25,25,.2) !important;background:transparent !important;color:#191919 !important;border-radius:16px !important;font-weight:700 !important;height:52px !important}
+#app .bloc-totaux{background:#191919 !important;border:none !important;border-radius:20px !important;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.25) !important}
+#app .ligne-total{background:transparent !important;border-color:rgba(255,255,255,.08) !important;padding:14px 18px !important}
+#app .total-label{color:#A1A1AA !important}
+#app .total-valeur{color:#FFFFFF !important;font-weight:700 !important}
+#app .ligne-total.ttc{background:linear-gradient(135deg,#F2842C,#E8650A) !important;padding:18px !important}
+#app .ligne-total.ttc .total-label,#app .ligne-total.ttc .total-valeur{color:#FFFFFF !important;font-weight:800 !important}
+#app .ligne-total.ttc .total-valeur{font-size:24px !important}
+#app .btn-or{background:linear-gradient(135deg,#F2842C,#E8650A) !important;color:#FFFFFF !important;border:none !important;border-radius:16px !important;height:56px !important;font-size:16px !important;font-weight:800 !important;box-shadow:0 8px 22px rgba(232,101,10,.35) !important;margin-top:16px !important}
+#app .btn-sombre{background:#191919 !important;color:#FFFFFF !important;border-radius:16px !important;height:54px !important;font-weight:800 !important}
+#app .btn-gris{border-radius:14px !important}
+#pave{border-top:3px solid #E8650A !important}
+#pave .touche-ok{background:linear-gradient(135deg,#F2842C,#E8650A) !important;color:#fff !important}
+body.dark #app #contenu{background:#1C1C1E !important}
+body.dark #app .btn-prest,body.dark #app .btn-interv,body.dark #app .champ-tap,body.dark #app .carte,body.dark #app .bloc-desig-corps{background:#2C2C2E !important;color:#fff !important;border-color:#3A3A3C !important}
+body.dark #app .champ-val,body.dark #app .titre-section{color:#fff !important}
+body.dark #app .btn-interv.actif{background:#E8650A !important;border-color:#E8650A !important}
+
+/* --- Tresorerie solo --- */
+.tr-kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.tr-kpi{background:var(--carte);border-radius:14px;padding:12px;box-shadow:var(--ombre)}
+.tr-kpi .v{font-size:19px;font-weight:800;color:var(--txt)}
+.tr-kpi .l{font-size:10px;color:var(--txt-3);text-transform:uppercase;letter-spacing:.06em;margin-top:3px}
+.tr-kpi.hero{grid-column:1 / -1;background:var(--eco-anth);color:#fff}
+.tr-kpi.hero .v{color:#fff;font-size:28px}
+.tr-kpi.hero .l{color:#A1A1AA}
+.tr-kpi.hero .s{font-size:12px;color:#D4D4D8;margin-top:6px;line-height:1.5}
+.tr-per{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin-bottom:10px}
+.tr-per button{flex-shrink:0;border:1.5px solid var(--bord-fort);background:var(--carte);color:var(--txt);padding:6px 11px;border-radius:16px;font-size:12px;font-weight:600;cursor:pointer;font-family:-apple-system,sans-serif}
+.tr-per button.on{background:var(--eco-orange);border-color:var(--eco-orange);color:#fff}
+.tr-card{background:var(--carte);border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:var(--ombre)}
+.tr-titre{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--txt-3);margin-bottom:8px}
+.tr-ligne{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;color:var(--txt)}
+.tr-ligne b{font-weight:700}
+.tr-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--survol);border-radius:12px;padding:4px;margin-bottom:12px}
+.tr-tabs button{border:none;background:none;padding:8px 2px;border-radius:9px;font-size:12px;font-weight:600;color:var(--txt-3);cursor:pointer;font-family:-apple-system,sans-serif}
+.tr-tabs button.on{background:var(--carte);color:var(--eco-orange);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.tr-item{display:flex;align-items:center;gap:9px;background:var(--fond);border-radius:10px;padding:9px 10px;margin-bottom:6px}
+.tr-item .info{flex:1;min-width:0}
+.tr-item .n{font-size:13.5px;font-weight:600;color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tr-item .d{font-size:11px;color:var(--txt-3);margin-top:1px}
+.tr-item .m{font-size:14px;font-weight:700;flex-shrink:0}
+.tr-rond{width:24px;height:24px;border-radius:12px;border:2px solid var(--bord-fort);background:none;cursor:pointer;flex-shrink:0;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+.tr-rond.on{background:var(--succes);border-color:var(--succes)}
+.tr-x{background:var(--erreur-doux);border:none;color:var(--erreur);width:24px;height:24px;border-radius:12px;font-size:14px;cursor:pointer;flex-shrink:0}
+.tr-form{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.tr-form .plein{grid-column:1 / -1}
+.tr-form input,.tr-form select{width:100%;padding:9px 10px;border:1.5px solid var(--bord-fort);border-radius:9px;background:var(--fond);color:var(--txt);font-size:14px;font-family:-apple-system,sans-serif;outline:none;-webkit-appearance:none;box-sizing:border-box}
+.tr-btn{width:100%;padding:11px;border:none;border-radius:10px;background:linear-gradient(135deg,var(--eco-orange-2),var(--eco-orange));color:#fff;font-size:14px;font-weight:700;cursor:pointer;font-family:-apple-system,sans-serif}
+.tr-btn.sec{background:var(--survol);color:var(--txt)}
+.tr-vide{text-align:center;color:var(--txt-3);font-size:13px;padding:14px}
+.tr-bars{display:flex;align-items:flex-end;gap:4px;height:90px;margin:6px 0 4px}
+.tr-bars .c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;cursor:pointer}
+.tr-bars .p{display:flex;gap:1px;align-items:flex-end;height:78px;width:100%}
+.tr-bars .p i{flex:1;border-radius:3px 3px 0 0;min-height:1px;display:block}
+.tr-bars .c span{font-size:9px;color:var(--txt-3);margin-top:3px}
+.tr-bars .c.on span{color:var(--eco-orange);font-weight:800}
+.tr-leg{display:flex;gap:12px;font-size:11px;color:var(--txt-3)}
+.tr-leg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+body.dark .tr-kpi,body.dark .tr-card{background:#2C2C2E}
+body.dark .tr-kpi.hero{background:#111}
+#tresor-body{padding-bottom:calc(env(safe-area-inset-bottom,34px) + 120px) !important}
+.acc-btn.acc-btn-gold{background:linear-gradient(135deg,#F2842C,#E8650A) !important;box-shadow:0 8px 22px rgba(232,101,10,.3) !important}
+.acc-btn.acc-btn-gold .acc-lbl,.acc-btn.acc-btn-gold .acc-desc{color:#fff !important}
