@@ -99,3 +99,33 @@ body.dark .tr-kpi.hero{background:#111}
 #tresor-body{padding-bottom:calc(env(safe-area-inset-bottom,34px) + 120px) !important}
 .acc-btn.acc-btn-gold{background:linear-gradient(135deg,#F2842C,#E8650A) !important;box-shadow:0 8px 22px rgba(232,101,10,.3) !important}
 .acc-btn.acc-btn-gold .acc-lbl,.acc-btn.acc-btn-gold .acc-desc{color:#fff !important}
+
+/* ===== iPhone Duo : colonne systeme a droite -> la barre de menu s'y loge, verticale ===== */
+body.duo-droite{padding-right:var(--sar) !important;box-sizing:border-box}
+body.duo-droite .ecran-plein,
+body.duo-droite #panneau-tresor,
+body.duo-droite #panneau-ia,
+body.duo-droite #overlay-devis,
+body.duo-droite #overlay-voir-devis,
+body.duo-droite > div[style*="position:fixed;inset:0"]{right:var(--sar) !important}
+body.duo-droite #pave,body.duo-droite #barre-install{left:0 !important;right:var(--sar) !important;transform:none !important;width:auto !important;max-width:none !important}
+body.duo-droite #ecran-accueil,body.duo-droite #contenu{padding-right:0 !important;padding-left:0 !important}
+body.duo-droite #contenu{padding-left:14px !important;padding-right:14px !important}
+body.duo-droite #bottom-nav{
+  left:auto !important;
+  right:calc((var(--sar) - 72px) / 2) !important;
+  top:52% !important; bottom:auto !important;
+  transform:translateY(-50%) !important;
+  width:72px !important; max-width:none !important;
+  flex-direction:column !important; gap:10px !important;
+  padding:14px 4px !important; border-radius:28px !important;
+  z-index:100000000 !important;
+}
+body.duo-droite .nav-item{padding:8px 2px !important;flex-direction:column !important}
+body.duo-droite .nav-item span{font-size:10px !important}
+body.duo-droite .nav-item.actif{color:#E8650A !important}
+body.duo-droite .nav-item.actif::after{
+  bottom:auto !important; left:-5px !important; right:auto !important; top:50% !important;
+  transform:translateY(-50%) !important; width:3px !important; height:22px !important;
+  background:#E8650A !important;
+}

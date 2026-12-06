@@ -552,3 +552,18 @@ document.addEventListener("DOMContentLoaded", function(){ var b = document.getEl
 window.addEventListener("load", function(){
   var lbl = document.querySelector("#ecran-users .ep-sous"); if (lbl) lbl.textContent = "Connexion";
 });
+
+// iPhone Duo : si l'ecran a une colonne systeme a droite (safe-area >= 70px),
+// on y place la barre de menu verticale.
+function detecterColonneDroite() {
+  var p = document.createElement("div");
+  p.style.cssText = "position:fixed;top:0;left:0;width:0;height:0;visibility:hidden;padding-right:env(safe-area-inset-right,0px)";
+  document.body.appendChild(p);
+  var sar = parseFloat(getComputedStyle(p).paddingRight) || 0;
+  p.remove();
+  document.documentElement.style.setProperty("--sar", sar + "px");
+  document.body.classList.toggle("duo-droite", sar >= 70);
+}
+window.addEventListener("load", detecterColonneDroite);
+window.addEventListener("resize", detecterColonneDroite);
+window.addEventListener("orientationchange", function(){ setTimeout(detecterColonneDroite, 300); });
