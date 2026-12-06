@@ -561,6 +561,9 @@ function detecterColonneDroite() {
   document.body.appendChild(p);
   var sar = parseFloat(getComputedStyle(p).paddingRight) || 0;
   p.remove();
+  // Mode deux ecrans a la verticale (pas de colonne systeme) : on reserve une colonne a droite
+  var w = window.innerWidth, h = window.innerHeight;
+  if (sar < 70 && w >= 460 && w <= 900 && h > w) sar = 130;
   document.documentElement.style.setProperty("--sar", sar + "px");
   document.body.classList.toggle("duo-droite", sar >= 70);
 }

@@ -113,10 +113,10 @@ body.duo-droite #ecran-accueil,body.duo-droite #contenu{padding-right:0 !importa
 body.duo-droite #contenu{padding-left:14px !important;padding-right:14px !important}
 body.duo-droite #bottom-nav{
   left:auto !important;
-  right:calc((var(--sar) - 72px) / 2) !important;
+  right:calc((var(--sar) - 84px) / 2) !important;
   top:52% !important; bottom:auto !important;
   transform:translateY(-50%) !important;
-  width:72px !important; max-width:none !important;
+  width:84px !important; max-width:none !important;
   flex-direction:column !important; gap:10px !important;
   padding:14px 4px !important; border-radius:28px !important;
   z-index:100000000 !important;
